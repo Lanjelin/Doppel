@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Doppel
+## Notes: Your setup, cloned to every character. Shared profiles for options, nameplates, resources, Cooldown Manager, damage meter, keybinds, macros, Edit Mode layout, chat windows and the addon list. Save once, load what you tick.
+## Author: Lanjelin
+## Version: @project-version@
+## X-License: MIT
+## X-Curse-Project-ID: 1875227
+## SavedVariables: DoppelDB
+## IconTexture: Interface\AddOns\Doppel\Textures\Logo
+## AddonCompartmentFunc: Doppel_OnCompartmentClick
+
+Doppel.lua
